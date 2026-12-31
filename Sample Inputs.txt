@@ -93,7 +93,6 @@ C4	Attendance limit	35000
 # ===============================================
 # ===============================================
 
-
 Task D: Five Correct Sample Input Sets
 Sample 1
 Section	Input	Value
