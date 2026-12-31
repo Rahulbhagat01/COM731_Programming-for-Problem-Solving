@@ -1,5 +1,4 @@
 # Reusable functions for the COM731 Premier League Match Analysis project
-
 def _column_index(header, column_name):
     """Return the position of a column in the CSV header."""
     try:
