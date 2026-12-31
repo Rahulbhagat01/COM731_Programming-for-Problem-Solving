@@ -29,7 +29,6 @@ def retrieve_home_matches(data, selected_team):
     return output
     
 
-
 def retrieve_day_performance(data, selected_day, attendance_threshold):
     """Return match performance fields for a day above an attendance threshold."""
     header = data[0]
