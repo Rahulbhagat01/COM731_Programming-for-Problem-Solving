@@ -41,6 +41,7 @@ B4	Total shots threshold	10
 # ===============================================
 # ===============================================
 
+
 Task C: Five Verified Sample Input Sets
 Sample 1
 Section	Input	Value
