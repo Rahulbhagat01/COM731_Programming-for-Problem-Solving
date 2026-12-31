@@ -1,15 +1,13 @@
 # Premier League Match Analysis Application
 
-\<p align="center">
-&#x20; \<strong>COM731 | Programming for Problem Solving\</strong>\<br>
-&#x20; Python-Based Football Data Retrieval, Analysis and Visualisation
-\</p>
+<p align="center">
+  <strong>COM731 | Programming for Problem Solving</strong><br>
+  Python-Based Football Data Retrieval, Analysis and Visualisation
+</p>
 
 ---
 
 ## Project Navigation
-
-Use the links below to navigate directly to different sections.
 
 - [Project Overview](#project-overview)
 - [Project Objectives](#project-objectives)
@@ -21,6 +19,7 @@ Use the links below to navigate directly to different sections.
 - [How to Use the Application](#how-to-use-the-application)
 - [Visualisation Examples](#visualisation-examples)
 - [Development and Version Control](#development-and-version-control)
+- [Running the Application](#running-the-application)
 
 ---
 
@@ -44,15 +43,15 @@ The application uses a main Jupyter Notebook for user interaction and a separate
 
 The application uses the Premier League matches dataset containing:
 
-| Dataset characteristic |                                                       Details |
-| ---------------------- | ------------------------------------------------------------: |
-| Total records          |                                                           741 |
-| Total columns          |                                                            25 |
-| Data format            |                                                           CSV |
-| Main information       | Teams, goals, possession, attendance, formations and referees |
+| Dataset characteristic | Details |
+|---|---:|
+| Total records | 741 |
+| Total columns | 25 |
+| Data format | CSV |
+| Main information | Teams, goals, possession, attendance, formations and referees |
 
-\<details>
-\<summary>\<strong>View the main dataset attributes\</strong>\</summary>
+<details>
+<summary><strong>View the main dataset attributes</strong></summary>
 
 - Match information: date, time, round, day and venue.
 - Team information: home team and opponent team.
@@ -61,7 +60,7 @@ The application uses the Premier League matches dataset containing:
 - Tactical information: formation, opponent formation and captain.
 - Match context: attendance and referee.
 
-\</details>
+</details>
 
 ## Project Structure
 
@@ -76,28 +75,29 @@ COM731_Project/
 └── .gitignore
 ```
 
-| File                         | Purpose                                |
-| ---------------------------- | -------------------------------------- |
-| `COM731_Main.ipynb`          | Main application and user interaction  |
-| `functions.py`               | Self-created reusable Python functions |
-| `Premier_League_matches.csv` | Premier League match dataset           |
-| `Sample Inputs.txt`           | Sample shown              |
-| `README.md`                  | Project documentation                  |
+| File | Purpose |
+|---|---|
+| `COM731_Main.ipynb` | Main application and user interaction |
+| `functions.py` | Self-created reusable Python functions |
+| `Premier_League_matches.csv` | Premier League match dataset |
+| `Sample Inputs.txt` | Sample inputs for testing the application |
+| `README.md` | Project documentation |
 
 ## Technologies Used
 
-| Technology       | Purpose                                |
-| ---------------- | -------------------------------------- |
-| Python           | Application development                |
-| CSV              | Reading match records                  |
-| Pandas           | Data processing and analysis           |
-| Matplotlib       | Data visualisation                     |
-| Jupyter Notebook | Application execution                  |
-| GitHub           | Version control and project management |
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| CSV | Reading match records |
+| Pandas | Data processing and analysis |
+| Matplotlib | Data visualisation |
+| Jupyter Notebook | Application execution |
+| GitHub | Version control and project management |
 
 ## Application Tasks
 
-\<details> \<summary>\<strong>Task A: Data Loading\</strong>\</summary>
+<details>
+<summary><strong>Task A: Data Loading</strong></summary>
 
 Loads the CSV dataset using two separate approaches.
 
@@ -106,10 +106,10 @@ Loads the CSV dataset using two separate approaches.
 
 The CSV list is used for Task B, while the Pandas DataFrame is used for Tasks C and D.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>Task B: CSV Data Retrieval\</strong>\</summary>
+<details>
+<summary><strong>Task B: CSV Data Retrieval</strong></summary>
 
 Retrieves match information using Python's CSV module.
 
@@ -118,10 +118,10 @@ Retrieves match information using Python's CSV module.
 - B3: Tactical formations and referee information.
 - B4: Customised data retrieval using user-defined conditions.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>Task C: Data Analysis\</strong>\</summary>
+<details>
+<summary><strong>Task C: Data Analysis</strong></summary>
 
 Uses Pandas to perform statistical analysis.
 
@@ -130,9 +130,10 @@ Uses Pandas to perform statistical analysis.
 - C3: Referee-related match analysis grouped by venue.
 - C4: Custom statistical analysis.
 
-\</details>
+</details>
 
-\<details> \<summary>\<strong>Task D: Data Visualisation\</strong>\</summary>
+<details>
+<summary><strong>Task D: Data Visualisation</strong></summary>
 
 Uses Matplotlib to generate graphical representations.
 
@@ -141,7 +142,7 @@ Uses Matplotlib to generate graphical representations.
 - D3: Possession and shots on target scatter plot.
 - D4: Custom match distribution pie chart.
 
-\</details>
+</details>
 
 ## Installation Guide
 
@@ -153,6 +154,9 @@ Install Python 3.10 or above.
 
 Open your terminal and execute:
 
+```bash
+pip install pandas matplotlib
+```
 
 ### Step 3: Open the project
 
@@ -170,34 +174,34 @@ Open `COM731_Main.ipynb` and execute the notebook cells sequentially.
 4. Enter the requested team names, match days, seasons, venues, formations or numerical thresholds.
 5. Review the displayed results and generated charts.
 
-\<details>
-\<summary>\<strong>Example user inputs\</strong>\</summary>
+<details>
+<summary><strong>Example user inputs</strong></summary>
 
-| Task | Example input             |
-| ---- | ------------------------- |
-| B1   | Arsenal                   |
-| B2   | Saturday                  |
-| B3   | Goal threshold: 1         |
-| C1   | Season: 2022              |
-| C2   | Opponent: Manchester City |
-| C3   | Referee: Anthony Taylor   |
-| D1   | Venue: Home               |
-| D3   | Formation: 4-2-3-1        |
+| Task | Example input |
+|---|---|
+| B1 | Arsenal |
+| B2 | Sat |
+| B3 | Goal threshold: 1 |
+| C1 | Season: 2022 |
+| C2 | Opponent: Manchester City |
+| C3 | Referee: Anthony Taylor |
+| D1 | Venue: Home |
+| D3 | Formation: 4-2-3-1 |
 
 Use the exact available values displayed by the application when entering inputs.
 
-\</details>
+</details>
 
 ## Visualisation Examples
 
 The application generates four types of graphical visualisations.
 
-| Chart        | Purpose                                     |
-| ------------ | ------------------------------------------- |
-| Bar chart    | Compare average goals scored and conceded   |
-| Line chart   | Examine team scoring trends                 |
+| Chart | Purpose |
+|---|---|
+| Bar chart | Compare average goals scored and conceded |
+| Line chart | Examine team scoring trends |
 | Scatter plot | Examine possession and shooting performance |
-| Pie chart    | Display high-shot match distribution by day |
+| Pie chart | Display high-shot match distribution by day |
 
 ## Development and Version Control
 
@@ -205,24 +209,13 @@ GitHub is used to manage the project files and document development activities.
 
 The repository maintains a history of meaningful commits covering implementation, code refinement, debugging, testing and documentation.
 
-### Development checklist
-
-- [x] Create the main Jupyter Notebook.
-- [x] Develop the reusable Python module.
-- [x] Add the Premier League dataset.
-- [x] Implement data retrieval functions.
-- [x] Implement statistical analysis functions.
-- [x] Implement visualisation functions.
-- [ ] Complete final application testing.
-- [ ] Complete project documentation.
-
 ## Running the Application
 
 The application is designed to allow users to explore Premier League match data by providing their own inputs. Users can also experiment with sample inputs to understand how the application processes information and displays results.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>COM731 | Programming for Problem Solving\</strong>\<br>
-&#x20; Premier League Match Analysis Application
-\</p>
+<p align="center">
+  <strong>COM731 | Programming for Problem Solving</strong><br>
+  Premier League Match Analysis Application
+</p>
