@@ -1,0 +1,135 @@
+
+# ===============================================
+# ===============================================
+
+Task B: Data Retrieval Using Python Lists
+Sample 1
+Section	Input	Value
+B1	Home team	Arsenal
+B2	Day	Sat
+B2	Attendance threshold	30000
+B3	Goals threshold	1
+B4	Total shots threshold	10
+Sample 2
+Section	Input	Value
+B1	Home team	Chelsea
+B2	Day	Sun
+B2	Attendance threshold	25000
+B3	Goals threshold	2
+B4	Total shots threshold	12
+Sample 3
+Section	Input	Value
+B1	Home team	Liverpool
+B2	Day	Mon
+B2	Attendance threshold	20000
+B3	Goals threshold	1
+B4	Total shots threshold	8
+Sample 4
+Section	Input	Value
+B1	Home team	Manchester City
+B2	Day	Wed
+B2	Attendance threshold	30000
+B3	Goals threshold	2
+B4	Total shots threshold	15
+Sample 5
+Section	Input	Value
+B1	Home team	Tottenham Hotspur
+B2	Day	Sat
+B2	Attendance threshold	40000
+B3	Goals threshold	1
+B4	Total shots threshold	10
+
+# ===============================================
+# ===============================================
+
+Task C: Five Verified Sample Input Sets
+Sample 1
+Section	Input	Value
+C1	Season	2022
+C1	Possession threshold	50
+C1	Expected goals threshold	1
+C2	Opponent team	Manchester City
+C3	Season	2022
+C3	Referee	Anthony Taylor
+C4	Attendance limit	50000
+Sample 2
+Section	Input	Value
+C1	Season	2023
+C1	Possession threshold	55
+C1	Expected goals threshold	1.2
+C2	Opponent team	Arsenal
+C3	Season	2023
+C3	Referee	Michael Oliver
+C4	Attendance limit	45000
+Sample 3
+Section	Input	Value
+C1	Season	2024
+C1	Possession threshold	60
+C1	Expected goals threshold	1.5
+C2	Opponent team	Liverpool
+C3	Season	2024
+C3	Referee	Simon Hooper
+C4	Attendance limit	55000
+Sample 4
+Section	Input	Value
+C1	Season	2025
+C1	Possession threshold	45
+C1	Expected goals threshold	0.8
+C2	Opponent team	Chelsea
+C3	Season	2025
+C3	Referee	Craig Pawson
+C4	Attendance limit	40000
+Sample 5
+Section	Input	Value
+C1	Season	2025
+C1	Possession threshold	50
+C1	Expected goals threshold	1
+C2	Opponent team	Tottenham
+C3	Season	2025
+C3	Referee	Stuart Attwell
+C4	Attendance limit	35000
+
+
+# ===============================================
+# ===============================================
+
+
+Task D: Five Correct Sample Input Sets
+Sample 1
+Section	Input	Value
+D1	Venue	Home
+D2	Season	2022
+D3	Formation	4-2-3-1
+D4	Season	2022
+D4	Minimum total shots threshold	10
+Sample 2
+Section	Input	Value
+D1	Venue	Away
+D2	Season	2023
+D3	Formation	4-1-4-1
+D4	Season	2023
+D4	Minimum total shots threshold	12
+Sample 3
+Section	Input	Value
+D1	Venue	Home
+D2	Season	2024
+D3	Formation	4-4-1-1
+D4	Season	2024
+D4	Minimum total shots threshold	15
+Sample 4
+Section	Input	Value
+D1	Venue	Away
+D2	Season	2025
+D3	Formation	3-4-1-2
+D4	Season	2025
+D4	Minimum total shots threshold	10
+Sample 5
+Section	Input	Value
+D1	Venue	Home
+D2	Season	2025
+D3	Formation	4-2-3-1
+D4	Season	2025
+D4	Minimum total shots threshold	15
+
+
+
