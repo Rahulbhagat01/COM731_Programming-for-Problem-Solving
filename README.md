@@ -71,7 +71,7 @@ COM731_Project/
 ├── COM731_Main.ipynb
 ├── functions.py
 ├── Premier_League_matches.csv
-├── requirements.txt
+├── Sample Inputs.txt
 ├── README.md
 └── .gitignore
 ```
@@ -81,7 +81,7 @@ COM731_Project/
 | `COM731_Main.ipynb`          | Main application and user interaction  |
 | `functions.py`               | Self-created reusable Python functions |
 | `Premier_League_matches.csv` | Premier League match dataset           |
-| `requirements.txt`           | Required Python libraries              |
+| `Sample Inputs.txt`           | Sample shown              |
 | `README.md`                  | Project documentation                  |
 
 ## Technologies Used
@@ -153,9 +153,6 @@ Install Python 3.10 or above.
 
 Open your terminal and execute:
 
-```bash
-pip install -r requirements.txt
-```
 
 ### Step 3: Open the project
 
