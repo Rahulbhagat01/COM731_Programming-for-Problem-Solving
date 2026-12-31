@@ -8,7 +8,6 @@ def _column_index(header, column_name):
         raise ValueError("Required column not found: " + column_name)
 
 
-
 def _to_float(value):
     """Convert a value to a number safely."""
     try:
