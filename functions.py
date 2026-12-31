@@ -46,6 +46,7 @@ def retrieve_day_performance(data, selected_day, attendance_threshold):
     return output
 
 
+
 def retrieve_tactical_data(data, goal_threshold):
     """Return tactical and referee fields when both goal values meet the threshold."""
     header = data[0]
