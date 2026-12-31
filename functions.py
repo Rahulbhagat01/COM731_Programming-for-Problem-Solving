@@ -27,6 +27,7 @@ def retrieve_home_matches(data, selected_team):
             output.append([row[indexes[0]], row[indexes[1]],
                            row[indexes[2]], row[indexes[3]]])
     return output
+    
 
 
 def retrieve_day_performance(data, selected_day, attendance_threshold):
